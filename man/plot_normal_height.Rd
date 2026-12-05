@@ -31,7 +31,7 @@ The chart keeps a fixed aspect ratio, but the column of the names of the scales,
   depends on the width, on the number of scales and on the length of their names. The function
   lays the chart out at the given width, measuring its text as a PDF does, and adds up the
   heights. Other graphics devices measure text a little differently, which can leave a margin
-  of a fraction of a millimetre.
+  of a fraction of a millimeter.
 }
 \examples{
 plot_normal_height(plot_normal(), 7)

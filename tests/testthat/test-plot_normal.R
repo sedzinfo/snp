@@ -19,7 +19,7 @@ test_that("plot_normal() returns a ggplot that draws, in every palette and mode"
 test_that("plot_normal() draws scales of your own", {
   # tick marks only, with neither z_end nor colour
   expect_no_error(draw(plot_normal(data.frame(scale = "SCORE", z = -3:3, label = seq(20, 80, 10)))))
-  # bands only, some coloured
+  # bands only, some colored
   bands <- data.frame(scale = "LEVEL", z = c(-4, -1, 1), z_end = c(-1, 1, 4),
                       label = c("Low", "Average", "High"), colour = c("#c74845", NA, NA))
   expect_no_error(draw(plot_normal(bands)))

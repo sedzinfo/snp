@@ -14,7 +14,7 @@ pre.sourceCode code {
   white-space: inherit;
 }
 
-/* Footer like https://sedzinfo.github.io/: one centred line of small grey text under a full-width rule,
+/* Footer like https://sedzinfo.github.io/: one centered line of small gray text under a full-width rule,
    with a link back to the home page at the right */
 footer {
   display: grid;
@@ -43,7 +43,7 @@ footer a {
   color: inherit;
 }
 
-/* on phones the two parts stack, centred */
+/* on phones the two parts stack, centered */
 @media (max-width: 575.98px) {
   footer {
     grid-template-columns: 1fr;
@@ -58,7 +58,7 @@ footer a {
 
 /* phones and small tablets (below Bootstrap's lg breakpoint, where the navbar collapses) */
 @media (max-width: 991.98px) {
-  /* wide display maths scrolls sideways in its own box instead of widening the page
+  /* wide display math scrolls sideways in its own box instead of widening the page
      (the 1px padding keeps the anti-aliased edges of tall symbols from being clipped) */
   .katex-display {
     overflow-x: auto;

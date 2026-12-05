@@ -3,7 +3,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "snp: Plot standard normal distribution"
-abstract: "Draws the standard normal curve with score scales lined up under it: z, T, cumulative percentage, percentile, sten, stanine, grade and IQ, or scales defined in a data frame, each shown as labelled tick marks or coloured bands, in blues, reds, greens or a diverging palette, each with a light and a dark mode."
+abstract: "Draws the standard normal curve with score scales lined up under it: z, T, cumulative percentage, percentile, sten, stanine, grade and IQ, or scales defined in a data frame, each shown as labeled tick marks or colored bands, in blues, reds, greens or a diverging palette, each with a light and a dark mode."
 authors:
   - family-names: "Zacharatos"
     given-names: "Dimitrios"

@@ -6,7 +6,7 @@
 #' with the percentage of cases in each interval, with score scales lined up under it, so that
 #' a score on one scale can be read off on the others: by default the z, T, cumulative
 #' percentage, percentile, sten, stanine, grade and IQ scales, or scales you describe in a data
-#' frame. A scale can be a row of labelled tick marks (like T scores), a row of coloured bands
+#' frame. A scale can be a row of labeled tick marks (like T scores), a row of colored bands
 #' (like stanines), or both.
 #' @param scales A data frame with one row per tick mark or band, and the columns:
 #' \describe{
@@ -16,26 +16,26 @@
 #'   \item{label}{Text shown at the tick mark or inside the band.}
 #'   \item{z_end}{Optional. Where the band ends on the z axis. Leave the column out, or use
 #'     \code{NA}, for a tick mark.}
-#'   \item{colour}{Optional. Fill colour of the band. Bands without a colour take the colours
+#'   \item{colour}{Optional. Fill color of the band. Bands without a color take the colors
 #'     of \code{palette}.}
 #' }
 #' The default, \code{\link{standard_normal_scales_data}()}, holds the standard scales; its help
 #' page says how each one is defined.
-#' @param size Text size of all labels, in millimetres (ggplot2 text size). The default of 3
+#' @param size Text size of all labels, in millimeters (ggplot2 text size). The default of 3
 #'   suits figures around 7 inches wide; about 5 suits figures around 12 inches wide.
-#' @param palette The colours of the chart:
+#' @param palette The colors of the chart:
 #' \describe{
-#'   \item{"blues", "reds" or "greens"}{One colour, which shows how common a score is: under
+#'   \item{"blues", "reds" or "greens"}{One color, which shows how common a score is: under
 #'     the curve, the intervals that hold more cases are darker, so 34.13\% is the darkest and
 #'     0.13\% the lightest, and the bands are darker the nearer the mean they are.}
 #'   \item{"diverging"}{A neutral gray under the curve, and bands blue below the mean and red
-#'     above it, darker the further from the mean, with gray for a band centred on the mean.}
+#'     above it, darker the further from the mean, with gray for a band centered on the mean.}
 #' }
 #' @param mode \code{"light"} for dark text on a white background, or \code{"dark"} for light
-#'   text on a near-black background. In the dark mode the colours that are darker in the light
+#'   text on a near-black background. In the dark mode the colors that are darker in the light
 #'   mode are brighter instead, so that they still stand out from the background.
-#' @details The labels on the coloured areas are white or near-black, whichever stands out more
-#'   from the colour behind them. The names of the scales are in a column of their own, just
+#' @details The labels on the colored areas are white or near-black, whichever stands out more
+#'   from the color behind them. The names of the scales are in a column of their own, just
 #'   left of the scales, so a long name never runs into them. The percentages are on one line,
 #'   each over its interval, raised from the base of the curve by heights of their text, so that
 #'   they keep their place whatever the size of the figure. The lines, the gaps between
@@ -118,7 +118,7 @@ plot_normal<-function(scales=standard_normal_scales_data(),size=3,
   percentages$ink[3:6]<-label_ink(style$regions[c(2,1,1,2)])
   normal_plot<-ggplot()+
     geom_ribbon(data=regions,aes(x=.data$x,ymin=0,ymax=.data$y,group=.data$region,fill=I(.data$fill)))+
-    # the regions divided by gaps of the background colour
+    # the regions divided by gaps of the background color
     annotate("segment",x=z_score,xend=z_score,y=0,yend=dnorm(z_score),linewidth=.6*k,colour=ink$surface)+
     geom_line(data=snd,aes(x=.data$x,y=.data$y),linewidth=.75*k,colour=style$curve,linejoin="round")+
     annotate("text",x=percentages$x,y=0,label=percentages$label,vjust=-1.5,size=size,colour=percentages$ink)+
@@ -162,7 +162,7 @@ plot_normal<-function(scales=standard_normal_scales_data(),size=3,
 #'   depends on the width, on the number of scales and on the length of their names. The function
 #'   lays the chart out at the given width, measuring its text as a PDF does, and adds up the
 #'   heights. Other graphics devices measure text a little differently, which can leave a margin
-#'   of a fraction of a millimetre.
+#'   of a fraction of a millimeter.
 #' @return The height, a number in \code{units}.
 #' @seealso \code{\link{plot_normal}}
 #' @export
@@ -222,7 +222,7 @@ plot_normal_height<-function(plot=plot_normal(),width=7,units=c("in","cm","mm"))
 #' @return A data frame with the columns scale, z, z_end, label and colour, and one row per
 #'   tick mark (z, T, cumulative percentage, percentile and IQ, with \code{z_end} set to
 #'   \code{NA}) or per band (sten, stanine and grade). \code{colour} is \code{NA} throughout, so
-#'   that the bands take the colours of the palette of the chart; set it to colour a band
+#'   that the bands take the colors of the palette of the chart; set it to color a band
 #'   yourself.
 #' @seealso \code{\link{plot_normal}}
 #' @export

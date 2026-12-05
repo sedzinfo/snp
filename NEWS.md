@@ -25,7 +25,7 @@
 ## New
 
 * `plot_normal_height()` returns the height of a figure that a chart fills exactly at a given
-  width, in inches, centimetres or millimetres, to save it with `ggsave()` without empty margins.
+  width, in inches, centimeters or millimeters, to save it with `ggsave()` without empty margins.
 
 ## The chart
 

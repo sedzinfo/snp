@@ -20,26 +20,26 @@ plot_normal(
   \item{label}{Text shown at the tick mark or inside the band.}
   \item{z_end}{Optional. Where the band ends on the z axis. Leave the column out, or use
     \code{NA}, for a tick mark.}
-  \item{colour}{Optional. Fill colour of the band. Bands without a colour take the colours
+  \item{colour}{Optional. Fill color of the band. Bands without a color take the colors
     of \code{palette}.}
 }
 The default, \code{\link{standard_normal_scales_data}()}, holds the standard scales; its help
 page says how each one is defined.}
 
-\item{size}{Text size of all labels, in millimetres (ggplot2 text size). The default of 3
+\item{size}{Text size of all labels, in millimeters (ggplot2 text size). The default of 3
 suits figures around 7 inches wide; about 5 suits figures around 12 inches wide.}
 
-\item{palette}{The colours of the chart:
+\item{palette}{The colors of the chart:
 \describe{
-  \item{"blues", "reds" or "greens"}{One colour, which shows how common a score is: under
+  \item{"blues", "reds" or "greens"}{One color, which shows how common a score is: under
     the curve, the intervals that hold more cases are darker, so 34.13\% is the darkest and
     0.13\% the lightest, and the bands are darker the nearer the mean they are.}
   \item{"diverging"}{A neutral gray under the curve, and bands blue below the mean and red
-    above it, darker the further from the mean, with gray for a band centred on the mean.}
+    above it, darker the further from the mean, with gray for a band centered on the mean.}
 }}
 
 \item{mode}{\code{"light"} for dark text on a white background, or \code{"dark"} for light
-text on a near-black background. In the dark mode the colours that are darker in the light
+text on a near-black background. In the dark mode the colors that are darker in the light
 mode are brighter instead, so that they still stand out from the background.}
 }
 \value{
@@ -54,12 +54,12 @@ Draws the standard normal curve, divided at every standard deviation and marked
 with the percentage of cases in each interval, with score scales lined up under it, so that
 a score on one scale can be read off on the others: by default the z, T, cumulative
 percentage, percentile, sten, stanine, grade and IQ scales, or scales you describe in a data
-frame. A scale can be a row of labelled tick marks (like T scores), a row of coloured bands
+frame. A scale can be a row of labeled tick marks (like T scores), a row of colored bands
 (like stanines), or both.
 }
 \details{
-The labels on the coloured areas are white or near-black, whichever stands out more
-  from the colour behind them. The names of the scales are in a column of their own, just
+The labels on the colored areas are white or near-black, whichever stands out more
+  from the color behind them. The names of the scales are in a column of their own, just
   left of the scales, so a long name never runs into them. The percentages are on one line,
   each over its interval, raised from the base of the curve by heights of their text, so that
   they keep their place whatever the size of the figure. The lines, the gaps between

@@ -4,7 +4,7 @@
 
 ## What it does
 
-Draws the standard normal curve in R with score scales lined up under it: z, T, cumulative percentage, percentile, sten, stanine, grade and IQ, so that a score on one scale can be read off on the others. Colour shows how common a score is, in blues, reds or greens: the more cases an interval under the curve, or a band of the scales, holds, the darker it is. A diverging palette colours the bands blue below the mean and red above it instead. Each palette has a light and a dark mode.
+Draws the standard normal curve in R with score scales lined up under it: z, T, cumulative percentage, percentile, sten, stanine, grade and IQ, so that a score on one scale can be read off on the others. Color shows how common a score is, in blues, reds or greens: the more cases an interval under the curve, or a band of the scales, holds, the darker it is. A diverging palette colors the bands blue below the mean and red above it instead. Each palette has a light and a dark mode.
 
 ## Installation
 
@@ -88,7 +88,7 @@ More examples, from palettes and sizes to scales of your own, are in the [Exampl
 
 ## Palettes
 
-`palette` sets the colours, `"blues"` (the default), `"reds"`, `"greens"` or `"diverging"`, and `mode` the background, `"light"` (the default) or `"dark"`:
+`palette` sets the colors, `"blues"` (the default), `"reds"`, `"greens"` or `"diverging"`, and `mode` the background, `"light"` (the default) or `"dark"`:
 
 <img src="https://raw.githubusercontent.com/sedzinfo/snp/master/screenshots/palettes.svg" alt="The chart in every palette and mode: blues, reds and greens, darker where more cases fall, and the diverging palette, with the bands blue below the mean and red above it, each on a light and on a dark background">
 

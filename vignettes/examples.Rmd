@@ -41,7 +41,7 @@ T = 60 and IQ = 115, 84.1% of cases fall below it, and it is in stanine 7 and gr
 
 ## Palettes
 
-`palette` sets the colours. In `"blues"` (the default), `"reds"` and `"greens"`, colour shows how
+`palette` sets the colors. In `"blues"` (the default), `"reds"` and `"greens"`, color shows how
 common a score is: the intervals under the curve that hold more cases are darker, and so are the
 bands nearer the mean.
 
@@ -53,8 +53,8 @@ plot_normal(palette = "reds")
 plot_normal(palette = "greens")
 ```
 
-`"diverging"` leaves the area under the curve gray and colours the bands by where they sit against
-the mean: blue below it, red above it, darker the further from it, and gray for a band centred on
+`"diverging"` leaves the area under the curve gray and colors the bands by where they sit against
+the mean: blue below it, red above it, darker the further from it, and gray for a band centered on
 it.
 
 ```{r diverging, fig.alt = alt(standard, ", the area under the curve gray and the bands blue below the mean and red above it")}
@@ -64,7 +64,7 @@ plot_normal(palette = "diverging")
 ## Dark mode
 
 `mode = "dark"` draws light text on a near-black background, for slides and dark pages. The
-colours that are darker in the light mode are brighter instead, so that they still stand out from
+colors that are darker in the light mode are brighter instead, so that they still stand out from
 the background.
 
 ```{r dark, fig.alt = alt(standard, ", in blues on a near-black background")}
@@ -82,7 +82,7 @@ plot_normal(palette = "diverging", mode = "dark")
 ## Text size
 
 The chart keeps its proportions, about 2.2 times as wide as it is tall, so text that is the right
-size on a small figure is too small on a large one. `size` is the text size in millimetres: the
+size on a small figure is too small on a large one. `size` is the text size in millimeters: the
 default of 3 suits figures about 7 inches wide, and about 5 suits figures about 12 inches wide.
 The lines, the gaps between the bands and their rounded corners grow with it.
 
@@ -119,7 +119,7 @@ Each row is a tick mark or a band:
 - `z`: where the tick mark goes on the z axis, or where the band starts.
 - `z_end`: where the band ends, or `NA` for a tick mark.
 - `label`: the text at the tick mark or inside the band.
-- `colour`: the fill of the band, or `NA` for the colours of the palette.
+- `colour`: the fill of the band, or `NA` for the colors of the palette.
 
 Change the data frame and pass it to `plot_normal()` as its first argument, `scales`. Every scale
 you add makes the chart taller, so the figures below change height with the number of scales;
@@ -171,7 +171,7 @@ plot_normal(rbind(scales, linear_scale("SCALED", 10, 3), linear_scale("CEEB", 50
 ```
 
 Tick marks need not sit at whole standard deviations. Normal curve equivalents (NCE) have a mean
-of 50 and a standard deviation of 21.06, and are usually labelled at round values, each placed at
+of 50 and a standard deviation of 21.06, and are usually labeled at round values, each placed at
 its own z. NCE 1, 50 and 99 fall on the 1st, 50th and 99th percentiles:
 
 ```{r nce, fig.height = 2.4, fig.alt = alt("z, percentile and normal curve equivalent", ", where NCE 1, 50 and 99 line up with the 1st, 50th and 99th percentiles")}
@@ -213,7 +213,7 @@ extremes <- data.frame(scale = "EXTREMES", z = c(-4, 2), z_end = c(-2, 4),
 plot_normal(rbind(scales[scales$scale %in% c("z", "PERCENTILE"), ], extremes))
 ```
 
-## Colouring bands yourself
+## Coloring bands yourself
 
 A band with a `colour` keeps it whatever the palette; the labels on it turn white or near-black,
 whichever stands out more. A pass mark one standard deviation below the mean:
@@ -224,7 +224,7 @@ decision <- data.frame(scale = "DECISION", z = c(-4, -1), z_end = c(-1, 4),
 plot_normal(rbind(scales[scales$scale %in% c("z", "T"), ], decision))
 ```
 
-Bands with and without a colour can share a row, here stanines 7 to 9 picked out and the rest left
+Bands with and without a color can share a row, here stanines 7 to 9 picked out and the rest left
 to the palette:
 
 ```{r highlight, fig.height = 2.3, fig.alt = alt("z and stanine", ", with stanines 7 to 9 in red")}

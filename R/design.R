@@ -17,15 +17,15 @@ snp_step<-function(palette,steps) snp_ramps[[palette]][(steps-100)/50+1]
 # The inks of the light and the dark mode: the text, the names of the scales, the curve of the
 # diverging palette, the area under it, the rules between the rows, the tick marks, the
 # background (also the gaps between the regions under the curve) and the gray of a band
-# centred on the mean in the diverging palette.
+# centered on the mean in the diverging palette.
 snp_inks<-list(
   light=list(text="#0b0b0b",name="#52514e",curve="#52514e",wash="#ebeae6",rule="#e1e0d9",tick="#c3c2b7",surface="#ffffff",neutral="#c3c2b7"),
   dark=list(text="#f0efec",name="#c3c2b7",curve="#c3c2b7",wash="#2c2c2a",rule="#2c2c2a",tick="#52514e",surface="#1a1a19",neutral="#52514e"))
 ##########################################################################################
 # STYLE
 ##########################################################################################
-#' @title The colours of a chart
-#' @description In the blues, reds and greens, colour shows how common a score is: under the
+#' @title The colors of a chart
+#' @description In the blues, reds and greens, color shows how common a score is: under the
 #' curve, the intervals that hold more cases are darker (in the dark mode, brighter), and so
 #' are the bands near the mean. In the diverging palette, the area under the curve is a neutral
 #' wash, and the bands are blue below the mean and red above it, darker (in the dark mode,
@@ -34,7 +34,7 @@ snp_inks<-list(
 #' @param mode "light" or "dark".
 #' @return A list: \code{ink}, the inks of the mode; \code{regions}, the fills of the intervals
 #'   under the curve, from the one at the mean (34.13\%) out to the tails (0.13\%); \code{curve},
-#'   the colour of the curve.
+#'   the color of the curve.
 #' @noRd
 snp_style<-function(palette,mode) {
   ink<-snp_inks[[mode]]
@@ -47,18 +47,18 @@ snp_style<-function(palette,mode) {
 ##########################################################################################
 # BAND COLOURS
 ##########################################################################################
-#' @title Colours of bands
+#' @title Colors of bands
 #' @description In the blues, reds and greens, by how common the scores of the band are: the
 #' closer the middle of the band to the mean, the darker the band (in the dark mode, the
 #' brighter). In the diverging palette, by where the band sits against the mean: gray for a
-#' band centred on the mean, blue below it and red above it, darker (in the dark mode,
+#' band centered on the mean, blue below it and red above it, darker (in the dark mode,
 #' brighter) the further from the mean. The open ends of the outer bands (such as sten 1, which
 #' runs from \eqn{z = -4}) are cut at 2.5 standard deviations, so that a wide outer band is
-#' coloured like its neighbour.
+#' colored like its neighbor.
 #' @param start,end Where the bands start and end on the z axis.
 #' @param palette "blues", "reds", "greens" or "diverging".
 #' @param mode "light" or "dark".
-#' @return Hex colours, one per band.
+#' @return Hex colors, one per band.
 #' @importFrom grDevices colorRamp rgb
 #' @noRd
 band_colours<-function(start,end,palette="blues",mode="light") {
@@ -84,8 +84,8 @@ band_colours<-function(start,end,palette="blues",mode="light") {
 #' @title The ink of a label on a fill
 #' @description White or near-black, whichever stands out more from the fill by APCA
 #' lightness contrast (version 0.0.98G).
-#' @param fill Colours of the fills.
-#' @return Hex colours, one per fill.
+#' @param fill Colors of the fills.
+#' @return Hex colors, one per fill.
 #' @importFrom grDevices col2rgb
 #' @noRd
 label_ink<-function(fill) {
@@ -110,7 +110,7 @@ label_ink<-function(fill) {
 #' less a gap of 2 pixels (1.5 points) that separates it from the next band, with corners
 #' rounded by 3 points, both at the default text size of 3 and growing with it. The gap and
 #' the corners are in points, so they keep their size whatever the size of the figure.
-#' @param fill Colour of the band.
+#' @param fill Color of the band.
 #' @param k How much larger than at the default text size of 3 to make the gap and the corners.
 #' @return A grid grob.
 #' @noRd

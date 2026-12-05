@@ -10,7 +10,7 @@ standard_normal_scales_data()
 A data frame with the columns scale, z, z_end, label and colour, and one row per
   tick mark (z, T, cumulative percentage, percentile and IQ, with \code{z_end} set to
   \code{NA}) or per band (sten, stanine and grade). \code{colour} is \code{NA} throughout, so
-  that the bands take the colours of the palette of the chart; set it to colour a band
+  that the bands take the colors of the palette of the chart; set it to color a band
   yourself.
 }
 \description{
