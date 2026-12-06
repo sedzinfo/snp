@@ -1,6 +1,9 @@
-# snp 0.1.0
+# rsnp 0.1.0
 
 ## Breaking changes
+
+* The package is renamed from snp to rsnp. Install and load it as rsnp, with `library(rsnp)`.
+  Its functions keep their names.
 
 * `standard_normal_scales()`, `standard_normal_custom()` and `standard_normal_plot()` are replaced
   by one function, `plot_normal()`. It draws the standard scales by default, and scales of your own

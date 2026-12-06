@@ -1,4 +1,4 @@
 library(testthat)
-library(snp)
+library(rsnp)
 
-test_check("snp")
+test_check("rsnp")

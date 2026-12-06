@@ -1,4 +1,4 @@
-Package: snp
+Package: rsnp
 Title: Plot standard normal distribution
 Version: 0.1.0
 Authors@R: person("Dimitrios", "Zacharatos", , "dzacharatos@yahoo.com", role = c("aut", "cre"),
@@ -12,8 +12,8 @@ Description: Draws the standard normal curve with score scales lined up under it
     data frame, each shown as labeled tick marks or colored bands, in blues, reds, greens
     or a diverging palette, each with a light and a dark mode.
 License: GPL-3
-URL: https://sedzinfo.github.io/snp/, https://github.com/sedzinfo/snp
-BugReports: https://github.com/sedzinfo/snp/issues
+URL: https://sedzinfo.github.io/rsnp/, https://github.com/sedzinfo/rsnp
+BugReports: https://github.com/sedzinfo/rsnp/issues
 Encoding: UTF-8
 Config/roxygen2/version: 8.1.1
 Config/testthat/edition: 3

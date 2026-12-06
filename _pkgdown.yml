@@ -1,4 +1,4 @@
-url: https://sedzinfo.github.io/snp/
+url: https://sedzinfo.github.io/rsnp/
 
 template:
   bootstrap: 5
@@ -17,7 +17,7 @@ template:
   opengraph:
     image:
       src: card.png
-      alt: "snp: Plot standard normal distribution, with the normal curve and the z, T, percentile, sten, stanine, grade and IQ scales under it"
+      alt: "rsnp: Plot standard normal distribution, with the normal curve and the z, T, percentile, sten, stanine, grade and IQ scales under it"
 
 code:
   width: 200
@@ -36,7 +36,7 @@ navbar:
       aria-label: sedzinfo home page
     github:
       icon: fab fa-github
-      href: https://github.com/sedzinfo/snp
+      href: https://github.com/sedzinfo/rsnp
       aria-label: GitHub
 
 footer:

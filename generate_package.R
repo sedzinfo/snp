@@ -1,9 +1,9 @@
 ##########################################################################################
 # DIRECTORIES
 ##########################################################################################
-# R CMD check snp
-# R CMD Rd2pdf snp
-# R CMD build snp --resave-data
+# R CMD check rsnp
+# R CMD Rd2pdf rsnp
+# R CMD build rsnp --resave-data
 # .rs.restartR()
 library(devtools)
 library(roxygen2)
@@ -15,16 +15,16 @@ cat("\014")
 ##########################################################################################
 directory <- dirname(rstudioapi::getActiveDocumentContext()$path)
 setwd(directory)
-# usethis::create_package("snp")
+# usethis::create_package("rsnp")
 document()
-if ("snp" %in% loadedNamespaces()) unloadNamespace("snp") # an old version still loaded would make the reinstalled one look corrupt
-if ("snp" %in% rownames(installed.packages())) remove.packages("snp")
+if ("rsnp" %in% loadedNamespaces()) unloadNamespace("rsnp") # an old version still loaded would make the reinstalled one look corrupt
+if ("rsnp" %in% rownames(installed.packages())) remove.packages("rsnp")
 install()
-library(snp)
+library(rsnp)
 
 pkgdown::build_site(getwd())
-system("R CMD Rd2pdf . --force --no-preview --output=snp.pdf")
-if (.Platform$OS.type == "windows") shell.exec("snp.pdf") else system("evince snp.pdf")
+system("R CMD Rd2pdf . --force --no-preview --output=rsnp.pdf")
+if (.Platform$OS.type == "windows") shell.exec("rsnp.pdf") else system("evince rsnp.pdf")
 system("R CMD build . --resave-data")
 
 plot_normal(size=7)

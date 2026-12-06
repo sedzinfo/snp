@@ -1,5 +1,5 @@
 # Builds the pkgdown site on every push to main and publishes it with GitHub Pages:
-#   https://sedzinfo.github.io/snp/
+#   https://sedzinfo.github.io/rsnp/
 # Needs Settings > Pages > Build and deployment > Source set to "GitHub Actions", and main allowed
 # to deploy in Settings > Environments > github-pages > Deployment branches and tags.
 # From the Actions tab, "Run workflow" rebuilds the site without a push.

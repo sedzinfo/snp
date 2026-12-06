@@ -25,7 +25,7 @@ score on one scale can be read off on the others. This article starts from the d
 works up to charts with scales of your own.
 
 ```{r setup}
-library(snp)
+library(rsnp)
 ```
 
 ## The default chart

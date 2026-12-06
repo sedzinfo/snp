@@ -1,6 +1,6 @@
 ---
 title: "Saving as vector graphics"
-description: "Save the standard normal chart of snp as a vector graphic, in PDF, SVG, EMF or EPS, so it stays sharp at any size and in print."
+description: "Save the standard normal chart of rsnp as a vector graphic, in PDF, SVG, EMF or EPS, so it stays sharp at any size and in print."
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Saving as vector graphics}
@@ -19,7 +19,7 @@ far it is zoomed in and however large it is printed. `plot_normal()` returns a g
 format, and `device` chooses how the file is written.
 
 ```{r setup}
-library(snp)
+library(rsnp)
 ```
 
 The chart below is itself an SVG: zoom into the page and it stays sharp.
