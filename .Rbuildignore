@@ -9,5 +9,5 @@
 ^pkgdown$
 ^\.github$
 ^LICENSE$
-^screenshots$
+^man/figures$
 ^CITATION\.cff$
