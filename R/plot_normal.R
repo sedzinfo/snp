@@ -78,7 +78,7 @@ plot_normal<-function(scales=standard_normal_scales_data(),size=3,
     stop("the z and z_end columns of scales must be numeric",call.=FALSE)
   scales<-data.frame(scale=as.character(scales$scale),z=scales$z,z_end=as.numeric(scales$z_end),
                      label=as.character(scales$label),colour=as.character(scales$colour))
-  style<-snp_style(palette,mode)
+  style<-rsnp_style(palette,mode)
   ink<-style$ink
   z_score<- -4:4
   # the curve over the span of the scales, where it meets the bottom of the area under it

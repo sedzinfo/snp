@@ -80,7 +80,7 @@ test_that("bands mirrored about the mean take the same colour, except in the div
 })
 
 test_that("labels on a fill are white or near-black, whichever stands out more", {
-  expect_equal(label_ink(c("#ffffff", "#000000")), c(snp_inks$light$text, "#ffffff"))
+  expect_equal(label_ink(c("#ffffff", "#000000")), c(rsnp_inks$light$text, "#ffffff"))
 })
 
 test_that("plot_normal_height() gives the height that fits the chart", {
