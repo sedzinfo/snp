@@ -1,4 +1,5 @@
 .Rproj.user
+.RData
 .Rhistory
 
 # the package tarball and the PDF manual: the Build package tarball workflow publishes them
